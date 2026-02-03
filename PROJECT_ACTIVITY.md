@@ -28,3 +28,4 @@
 - [2026-01-30 14:08:56] docs: Update panduan instalasi aplikasi
 - [2026-02-03 15:35:25] docs: Update panduan instalasi aplikasi
 - [2026-02-03 18:52:48] style: Fix layout responsif e-commerce
+- [2026-02-03 11:09:11] docs: Update panduan instalasi aplikasi
