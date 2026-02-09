@@ -32,3 +32,4 @@
 - [2026-02-05 17:57:51] perf: Optimalkan query database katalog
 - [2026-02-05 10:14:14] feat: Tambahkan modul produk & keranjang belanja
 - [2026-02-08 10:30:30] feat: Tambahkan modul produk & keranjang belanja
+- [2026-02-09 11:41:43] style: Fix layout responsif e-commerce
