@@ -67,3 +67,4 @@
 - [2026-03-05 11:39:41] docs: Update panduan instalasi aplikasi
 - [2026-03-07 17:27:21] perf: Optimalkan query database katalog
 - [2026-03-09 19:49:47] docs: Update panduan instalasi aplikasi
+- [2026-03-09 12:06:10] style: Fix layout responsif e-commerce
