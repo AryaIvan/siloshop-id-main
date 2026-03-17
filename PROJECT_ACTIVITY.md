@@ -75,3 +75,4 @@
 - [2026-03-11 17:45:59] docs: Update panduan instalasi aplikasi
 - [2026-03-13 13:33:39] perf: Optimalkan query database katalog
 - [2026-03-13 16:50:02] feat: Tambahkan modul produk & keranjang belanja
+- [2026-03-17 17:17:31] feat: Tambahkan modul produk & keranjang belanja
